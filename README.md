@@ -1,5 +1,7 @@
 # weft
 
+<p align="center"><img src="assets/weft-128.png" width="104" alt="weft"></p>
+
 *The thread that pulls finished downloads through the loom.*
 
 A tiny watchdog container that turns finished **direct-download** (DDL, JDownloader, mediathek) dumps into a clean Jellyfin library.
