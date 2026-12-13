@@ -1,0 +1,13 @@
+# runtime
+config/
+state.json
+.env
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+
+# os
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+name: importer
+
+services:
+  ddl-importer:
+    build: .
+    image: ddl-importer:latest
+    container_name: ddl-importer
+    restart: unless-stopped
+    user: "99:100"                 # Unraid: nobody:users
+    env_file: .env
+    environment:
+      - TZ=Europe/Berlin
+    volumes:
+      - /mnt/user/Data:/data
+      - /mnt/user/appdata/ddl-importer/config:/config
