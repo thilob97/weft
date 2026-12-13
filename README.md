@@ -1,6 +1,6 @@
 # weft
 
-<p align="center"><img src="assets/weft-128.png" width="104" alt="weft"></p>
+<p align="center"><img src="assets/weft-logo.svg" width="372" alt="weft"></p>
 
 *The thread that pulls finished downloads through the loom.*
 
