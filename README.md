@@ -1,6 +1,10 @@
-# ddl-importer
+# weft
+
+*The thread that pulls finished downloads through the loom.*
 
 A tiny watchdog container that turns finished **direct-download** (DDL, JDownloader, mediathek) dumps into a clean Jellyfin library.
+
+> Named after the weaving term: a heddle lifts the warp threads so the shuttle can carry the weft through. This is the thread that turns a loose pile of downloads into an ordered library.
 
 Watches a download folder, waits until a package stops changing, resolves the real title through your existing Radarr/Sonarr instance, renames the files the way the *arrs expect, moves them into place and triggers a Jellyfin scan.
 
@@ -49,7 +53,8 @@ Everything lives in one appdata folder, and that folder *is* this repository —
 
 ```bash
 cd /mnt/user/appdata
-git clone https://github.com/thilob97/ddl-importer.git
+# clone into the existing folder name, so the compose mounts stay valid
+git clone https://github.com/thilob97/weft.git ddl-importer
 cd ddl-importer
 cp .env.example .env
 $EDITOR .env          # keys, paths, Jellyfin URL
